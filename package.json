@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "dev": "NODE_ENV=dev ./scripts/dev"
+    "dev": "NODE_ENV=dev ./scripts/dev",
+    "build": "vite build"
   },
   "author": "",
   "license": "UNLICENSED",

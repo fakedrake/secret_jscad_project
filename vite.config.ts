@@ -24,6 +24,7 @@ export default async ({ mode }) => {
 
   // https://vitejs.dev/config/
   return defineConfig({
+    base: '/my-jscad-project/',
     root,
     publicDir,
     appType: 'mpa',
